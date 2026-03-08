@@ -5,11 +5,11 @@ class ExpenseListScreen extends StatelessWidget {
   ExpenseListScreen({super.key});
 
   final List<Map<String, dynamic>> expenses = [
-    {"title": "Lunch", "amount": 12.50, "date": "Mar 12"},
-    {"title": "Coffee", "amount": 4.20, "date": "Mar 12"},
-    {"title": "Transport", "amount": 3.00, "date": "Mar 11"},
-    {"title": "Groceries", "amount": 32.80, "date": "Mar 10"},
-    {"title": "Movie", "amount": 10.00, "date": "Mar 9"},
+    {"title": "Jollibee Meal", "amount": 120.00, "date": "Mar 12"},
+    {"title": "Milk Tea", "amount": 85.00, "date": "Mar 12"},
+    {"title": "Jeepney Fare", "amount": 13.00, "date": "Mar 11"},
+    {"title": "Rice & Grocery", "amount": 450.00, "date": "Mar 10"},
+    {"title": "Cinema Ticket", "amount": 280.00, "date": "Mar 9"},
   ];
 
   @override
