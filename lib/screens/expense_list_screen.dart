@@ -4,13 +4,7 @@ import '../widgets/expense_item.dart';
 class ExpenseListScreen extends StatelessWidget {
   ExpenseListScreen({super.key});
 
-  final List<Map<String, dynamic>> expenses = [
-    {"title": "Jollibee Meal", "amount": 120.00, "date": "Mar 12"},
-    {"title": "Milk Tea", "amount": 85.00, "date": "Mar 12"},
-    {"title": "Jeepney Fare", "amount": 13.00, "date": "Mar 11"},
-    {"title": "Rice & Grocery", "amount": 450.00, "date": "Mar 10"},
-    {"title": "Cinema Ticket", "amount": 280.00, "date": "Mar 9"},
-  ];
+  final List<Map<String, dynamic>> expenses = [];
 
   @override
   Widget build(BuildContext context) {
